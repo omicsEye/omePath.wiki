@@ -6,7 +6,7 @@ If you use the deepath software, please cite our manuscript:
 
 Rahnavard et al. **deepath: a generic tool for omics enrichment analysis**.
 
-If you have questions, please submit it as an issue using [deepath issue tracker](https://github.com/RahLab/deepath/issues).
+If you have questions, please submit it as an issue using [deepath issue tracker](https://github.com/omicsEye/deepath/issues).
 
 --------------------------------------------
 
@@ -61,7 +61,7 @@ deepath can be installed as an R package and run as an R function. You will need
 3. Install the CRAN dependencies:
     * ``> install.packages(c('future', 'downloader', 'reader', 'backports', 'gsEasy','pscl','pbapply','car','nlme','dplyr','vegan','chemometrics','ggplot2','pheatmap','cplm','hash','logging','data.table'), repos='http://cran.r-project.org')``
 4. Install deepath (and also all dependencies from CRAN): 
-    * ``> devtools::install_github('RahLab/deepath', force = TRUE)``
+    * ``> devtools::install_github('omicsEye/deepath', force = TRUE)``
 
 ### Download the mapping database ###
 
