@@ -92,16 +92,18 @@ $ R
 
 # smpdb_metabolites_db has the path to the file for SMPDB metabolites database
 # call the function
->res <- deepath(stats_table = ='/path-to-input/stats_table.txt', 
-                       output = '/path-to-output/',
-                        score_col = 'logFC',
-                        pval_threshold = .05,
-                        fdr_threshold = NA,
-                        Pathway.Subject = 'Metabolic',
-                        do_plot = TRUE,
-                        mapper_pathway2feature_file = '/path-to-data/smpdb_metabolites.csv',
-                        method = 'wilcox',
-                        min_member = 2)
+>res <- deepath::deepath(stats_table='/path-to-input/stats_table.txt',
+                   output='/path-to-output/',
+                   score_col = 'logFC',
+                   pval_threshold = 0.05,
+                   fdr_threshold = NA,
+                   Pathway.Subject = 'Metabolic',
+                   method = 'gset',
+                   min_member=2,
+                   mapper_file=NA,
+                   do_plot = TRUE,
+                   pathway_col = "Pathway",
+                   feature_col = "Feature")
 ```
 
 ### Input Files ###
